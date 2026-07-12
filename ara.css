@@ -1,0 +1,310 @@
+*{
+     margin: 0px;
+    padding: 0px;
+}
+
+#nav{
+    width: 100%;
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+
+
+}
+#nav a{
+    text-decoration: none;
+    
+    font-size: 24px;
+    padding: 10px;
+    cursor: pointer;
+    color:rgb(34,65,41);
+    position: sticky;
+}
+#nav a:hover{
+    background-color: rgb(34,65,41) ;
+    color: rgb(240,205,126);
+
+}
+#body{
+    width: 90vw;
+    height: 500px;
+    margin: auto;
+    background-image: url(https://ik.imagekit.io/akshetha26/ara/ak.png);
+    font-size: 60px;
+    color: rgb(240,205,126);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+
+.discription{
+    font-size: 24px;
+    font-weight: 500;
+      font-family: "Carter One", system-ui;
+      padding-right: 50px;
+      padding-left: 50px;
+    text-align: center;
+
+    
+    
+}
+.maincontainer{
+    width: 100vw;
+    height: auto;
+    text-align: center;
+    padding: 20px;
+    font-size: 50px;
+    justify-content: center;
+    align-items: center;
+    color:rgb(34,65,41) ; 
+    
+
+    
+    
+
+}
+.maincontainer p{
+    width: 70vw;
+    height: auto;
+    font-size: 28px;
+    color: #04290f;
+    text-align: center;
+    margin: auto;
+    padding-top: 30px;
+}
+#mainbox{
+    width: 80vw;
+    height: 700px;
+    display: flex;
+    gap: 30px;
+    padding-top: 50px;
+    align-items: center;
+    justify-content: center;
+    margin: auto;
+    
+    
+
+    
+    
+}
+.form{
+        width: 30vw;
+    height: 60vh;
+
+    margin-left: 100px;
+    color: aliceblue;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    border: 8px rgb(34,65,41) solid;
+    border-radius: 20px;
+
+}
+.socials{
+    width:500px ;
+    height: 600px;
+    float: right;
+    
+    
+    
+    
+}
+input{
+    width: 25vw;
+    height: 4vh;
+    text-align: left;
+    font-size: 24px;
+}
+textarea{
+    width: 25vw;
+    height: 14vh;
+}
+.lets{
+    
+    width: 25vw; 
+    height: 5vh;
+     /* background-color: rgb(34,65,41); */
+     background-image: url(https://ik.imagekit.io/akshetha26/ara/ak.png);
+     color:rgb(240,205,126);
+
+}
+.minisocial a{
+    height: 40px;
+    display: flex;
+    gap: 10px;
+    text-decoration: none;
+    /* background-color: rgb(34,65,41); */
+    color: aliceblue;
+    justify-content: left;
+    padding: 5px;
+    margin: 10px;
+    background-image: url(https://ik.imagekit.io/akshetha26/ara/ak.png);
+    
+}
+#bags{
+    width: 90vw;
+    height: 500px;
+    margin: auto;
+    /* background-color: rgb(38, 71, 46); */
+    background-image: url(https://ik.imagekit.io/akshetha26/ara/ak.png);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+
+    
+    
+}
+.minibox{
+    width: 400px;
+    height: 350px;
+    background-color:white;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50px;
+    text-align: center;
+    color: rgb(240,205,126);
+            transition: 0.2s;
+
+    
+    
+   
+}
+.minibox:hover{
+    transform: translateY(-10px);
+
+}
+.minibox a{
+        text-decoration: none;
+    font-size: 24px;
+    color:#04290f;
+}
+
+
+.minibox img{
+    border-radius: 15px;
+
+}
+
+        #jute{
+            width: 70vw;
+            height: 500px;
+            gap: 50px;
+            display: flex;
+            flex-wrap: wrap;
+            margin: auto;
+            padding: 100px;
+            justify-content: center;
+            align-items: center;
+            
+
+
+        }
+        .image img{
+            width: 500px;
+            height: 500px;
+        }
+        .image{
+            width: 500px;
+            height: 500px;
+            border-radius: 20px;
+            border: 10px rgb(38, 71, 46) solid;
+            background-image: url(https://ik.imagekit.io/akshetha26/ara/jute2.png);
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+           
+    
+        .dis{
+            width: 600px;
+            height: 500px;
+            display: flex;
+            flex-wrap: wrap;
+             border-radius: 20px;
+            border: 10px rgb(38, 71, 46);
+            font-size: 28px;
+            color: #0b3d0b;
+            text-align: center;
+        }
+.miniboxx{
+    width: 350px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+
+   
+}
+.marquees{
+    width: 100%;
+    height: 250px;
+    display: flex;
+    
+    flex-direction: row;
+    
+     align-items: center;
+     justify-content: center;
+     
+    gap: 20px;
+}
+.minser{
+        /* background: #082a08; */
+            background-image: url(https://ik.imagekit.io/akshetha26/ara/ak.png);
+        
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.2s;
+    width: 200px;
+    height: 350px;
+    font-size: 28px;
+    color:rgb(240,205,126);
+    
+
+}
+
+.minser:hover {
+    transform: translateY(-10px);
+    background:rgb(34,65,41);
+}
+
+.minser h3 {
+    margin-bottom: 15px;
+}
+
+.minser p {
+    font-size: 24px;
+    color:white ;
+}
+.service{
+    width: 80vw;
+    height: auto;
+    gap: 20px;
+    margin: auto;
+    display: flex;
+    padding-top: 80px;
+}
+.ser{
+    width: 80vw;
+    height: 80px;
+    text-align: center;
+    color: #04290f;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin: auto;
+    font-size: 28px;
+    padding-top: 10px;
+}
